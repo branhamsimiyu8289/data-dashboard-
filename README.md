@@ -169,6 +169,6 @@ smp-command-centre/
 └── .gitignore         # Standard git ignore configurations
 ```
 
-## Auther
+## Author
 Branham Simiyu
 
