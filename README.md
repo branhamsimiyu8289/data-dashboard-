@@ -4,25 +4,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
-A lightweight, terminal-based analytics dashboard and data pipeline written in Python. The **SMP Command Centre** aggregates member activity metrics (daily steps, dietary fasting protocols, sleep, cold exposure habits), tracks weekly community-wide physical output, monitors active skill-sharing class enrollments, and exports structured operational summaries in JSON format.
-
----
-
-## 📋 Table of Contents
-
-- [Overview](#-overview)
-- [Key Features](#-key-features)
-- [Data Architecture](#-data-architecture)
-- [Getting Started](#-getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-- [Usage](#-usage)
-- [Example Terminal Output](#-example-terminal-output)
-- [JSON Schema & Export](#-json-schema--export)
-- [Project Structure](#-project-structure)
-- [License](#-license)
-
----
+A lightweight, terminal-based analytics dashboard and data pipeline written in Python. The **SMP Command Centre** aggregates member activity metrics (daily steps, dietary fasting protocols, sleep, cold exposure habits), tracks weekly community-wide physical output, monitors active skill-sharing class enrollments, and exports structured operational summaries in JSON format.
 
 ## 🔍 Overview
 
